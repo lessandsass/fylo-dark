@@ -19,5 +19,8 @@
   "bugs": {
     "url": "https://github.com/lessandsass/fylo-dark/issues"
   },
-  "homepage": "https://github.com/lessandsass/fylo-dark#readme"
+  "homepage": "https://github.com/lessandsass/fylo-dark#readme",
+  "devDependencies": {
+    "sass": "^1.109.0"
+  }
 }

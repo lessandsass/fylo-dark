@@ -33,8 +33,12 @@ $RECYCLE.BIN/
 # Windows shortcuts
 *.lnk
 
+# Dependencies
+node_modules/
+
 ### Windows ###
-#VS Code
-.vscode/settings.json
+# VS Code settings
+.vscode/
+
 
 # End of https://www.toptal.com/developers/gitignore/api/windows,sass
