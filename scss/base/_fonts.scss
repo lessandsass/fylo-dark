@@ -1,0 +1,15 @@
+// Font
+$font-heading: 'Raleway', sans-serif;
+$font-body: 'Open+Sans', sans-serif;
+
+// Font Weights
+$font-regular: 400;
+$font-semibold: 600;
+$font-bold: 700;
+
+// Font Mixin
+@mixin font($weight, $family: $font-body) {
+  font-family: $family;
+  font-weight: $weight;
+}
+
