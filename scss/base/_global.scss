@@ -12,3 +12,9 @@ body {
 h1 {
     color: colors.$white;
 }
+
+// Helper classes
+.blueRadialGradient {
+    background: linear-gradient(to right, colors.$darkBlue, colors.$softBlue);
+
+}

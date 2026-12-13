@@ -11,6 +11,10 @@ h1 {
   color: #fff;
 }
 
+.blueRadialGradient {
+  background: linear-gradient(to right, hsl(243, 58%, 33%), hsl(243, 86%, 85%));
+}
+
 header {
   display: flex;
   justify-content: space-between;
