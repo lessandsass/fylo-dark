@@ -14,3 +14,11 @@ body {
 .blueRadialGradient {
     background: radial-gradient(circle at bottom right, colors.$softBlue, colors.$darkBlue);
 }
+
+// Helper class 
+.wrapper {
+    padding: 52px 0;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}

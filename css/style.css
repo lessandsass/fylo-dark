@@ -11,6 +11,13 @@ body {
   background: radial-gradient(circle at bottom right, hsl(243, 86%, 85%), hsl(243, 58%, 33%));
 }
 
+.wrapper {
+  padding: 52px 0;
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
 header {
   display: flex;
   justify-content: space-between;
