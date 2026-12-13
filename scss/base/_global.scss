@@ -1,4 +1,5 @@
 @use "../abstracts/colors";
+@use "../base/fonts";
 
 html {
     box-sizing: border-box;
@@ -7,11 +8,6 @@ html {
 
 body {
     margin: 0;
-}
-
-header span {
-    color: colors.$white;
-    font-size: 3rem;
 }
 
 // Helper classes
