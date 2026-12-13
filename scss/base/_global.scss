@@ -15,6 +15,7 @@ h1 {
 
 // Helper classes
 .blueRadialGradient {
-    background: linear-gradient(to right, colors.$darkBlue, colors.$softBlue);
+    // background: linear-gradient(to right, colors.$darkBlue 45%, colors.$softBlue);
+    background: radial-gradient(circle farthest-side at right, colors.$softBlue, colors.$darkBlue);
 
 }
