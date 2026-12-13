@@ -14,7 +14,7 @@ body {
 }
 
 .blueRadialGradient {
-  background: radial-gradient(circle at bottom right, hsl(243, 86%, 85%), hsl(243, 58%, 33%));
+  background: radial-gradient(circle at 130% 120%, hsl(243, 86%, 85%), hsl(243, 58%, 33%));
 }
 
 .wrapper {
