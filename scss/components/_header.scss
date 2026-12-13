@@ -5,7 +5,11 @@ header {
     height: 700px;
 
     .logo {
-
+        display: block;
+        width: 56px;
+        height: 45px;
+        background-image: url('../../assets/images/logo.svg');
+        background-size: cover;
     }
 
     nav {

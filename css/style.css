@@ -7,8 +7,9 @@ body {
   margin: 0;
 }
 
-h1 {
+header span {
   color: #fff;
+  font-size: 3rem;
 }
 
 .blueRadialGradient {
@@ -20,6 +21,13 @@ header {
   justify-content: space-between;
   border: 2px solid red;
   height: 700px;
+}
+header .logo {
+  display: block;
+  width: 56px;
+  height: 45px;
+  background-image: url("../../assets/images/logo.svg");
+  background-size: cover;
 }
 
 /*# sourceMappingURL=style.css.map */
