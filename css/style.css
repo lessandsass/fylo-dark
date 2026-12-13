@@ -12,7 +12,7 @@ h1 {
 }
 
 .blueRadialGradient {
-  background: radial-gradient(circle farthest-side at right, hsl(243, 86%, 85%), hsl(243, 58%, 33%));
+  background: radial-gradient(circle at bottom right, hsl(243, 86%, 85%), hsl(243, 58%, 33%));
 }
 
 header {
