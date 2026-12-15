@@ -51,6 +51,9 @@ header .flex-container {
   padding: 0.5em 0.9em;
   border-radius: 4px;
 }
+.btn-primary:hover {
+  background-color: hsl(163, 95%, 38%);
+}
 
 .btn-secondary {
   margin-right: 0.4em;

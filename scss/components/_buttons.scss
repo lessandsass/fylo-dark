@@ -1,6 +1,8 @@
 @use "../base/fonts";
 @use "../abstracts/colors";
 
+@use "sass:color";
+
 .btn {
     text-decoration: none;
     font-family: fonts.$font-body;
@@ -13,6 +15,11 @@
     background-color: colors.$green;
     padding: 0.5em 0.9em;
     border-radius: 4px;
+
+    &:hover {
+        background-color: color.adjust(colors.$green, $lightness: -5%);;
+    }
+
 }
 
 .btn-secondary {
