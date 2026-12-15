@@ -1,6 +1,4 @@
 header {
-    display: flex;
-    justify-content: space-between;
     border: 2px solid red;
     height: 700px;
 
@@ -10,7 +8,9 @@ header {
         height: 35px;
     }
 
-    nav {
-
+    .flex-container {
+        display: flex;
+        justify-content: space-between;
     }
+
 }
