@@ -4,12 +4,17 @@
 html {
     box-sizing: border-box;
     font-size: 100%;
+    @include fonts.font(fonts.$font-heading);
 }
 
 *,
 *:after,
 *:before {
     box-sizing: inherit;
+}
+
+h1 {
+    margin: 0;
 }
 
 body {
