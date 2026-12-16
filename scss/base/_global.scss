@@ -28,8 +28,12 @@ body {
 
 // Helper class 
 .wrapper {
-    padding: 52px 0;
+    padding: 1.8em 0;
     width: 90%;
     max-width: 1200px;
     margin: 0 auto;
+
+    @media screen and (min-width: 1000px) {
+        padding: 3.2em 5em;
+    }
 }
