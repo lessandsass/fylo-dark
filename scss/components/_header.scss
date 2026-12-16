@@ -4,8 +4,11 @@ header {
 
     .logo {
         display: block;
-        width: 120px;
         height: 35px;
+    }
+
+    .logo img {
+        width: 5em;
     }
 
     .flex-container {
