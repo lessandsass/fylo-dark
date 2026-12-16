@@ -38,10 +38,32 @@ header .flex-container {
   justify-content: space-between;
 }
 
+.hero {
+  margin: 0 auto;
+  padding-top: 70px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 90%;
+  flex-wrap: wrap;
+}
+.hero__image {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+}
+.hero__text {
+  width: 45%;
+}
+.hero__text h1 {
+  font-size: 3rem;
+  color: #fff;
+}
+
 .btn {
   text-decoration: none;
   font-family: "Open+Sans", sans-serif;
-  font-size: 1.5rem;
+  font-size: 1.1rem;
   color: #fff;
   padding: 0.2em;
 }
