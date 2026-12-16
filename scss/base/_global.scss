@@ -26,6 +26,12 @@ body {
     background: radial-gradient(circle at 130% 120%, colors.$softBlue, colors.$darkBlue);
 }
 
+/*
+##### Media Query #####
+*/
+$mq-1000-up: "screen and (min-width: 1000px)";
+
+
 // Helper class 
 .wrapper {
     padding: 1.8em 0;
@@ -33,7 +39,7 @@ body {
     max-width: 1200px;
     margin: 0 auto;
 
-    @media screen and (min-width: 1000px) {
+    @media #{$mq-1000-up} {
         padding: 3.2em 5em;
     }
 }
