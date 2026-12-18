@@ -1,6 +1,8 @@
+$mq-1000-up: "screen and (min-width: 1000px)";
+
 header {
     border: 2px solid red;
-    height: 96vh;
+    height: 110vh;
 
     .logo {
         display: block;
@@ -9,6 +11,11 @@ header {
 
     .logo img {
         width: 5em;
+
+        @media #{$mq-1000-up} {
+            width: 8em;
+        }
+
     }
 
     .flex-container {
