@@ -3,19 +3,25 @@
 
 @use "sass:color";
 
+$mq-1000-up: "screen and (min-width: 1000px)";
+
 .btn {
     text-decoration: none;
     font-family: fonts.$font-body;
-    font-size: 1.1rem;
     color: colors.$white;
-    padding: 0.2em;
+    font-size: 0.8rem;
 }
 
 .btn-primary {
     background-color: colors.$green;
-    padding: 0.5em 0.9em;
+    padding: 0.4em 0.7em;
     border-radius: 4px;
     transition: background-color 300ms ease-in-out;
+
+    @media #{$mq-1000-up} {
+        padding: 0.36em 1.1em;
+        font-size: 1.2rem;
+    }
 
     &:hover {
         background-color: color.adjust(colors.$green, $lightness: -5%);;
@@ -25,4 +31,10 @@
 
 .btn-secondary {
     margin-right: 0.4em;
+    padding: 0.2em 0.4em;
+
+    @media #{$mq-1000-up} {
+        font-size: 1.2rem;
+    }
+
 }
