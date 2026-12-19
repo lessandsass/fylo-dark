@@ -2,7 +2,11 @@ $mq-1000-up: "screen and (min-width: 1000px)";
 
 header {
     border: 2px solid red;
-    height: 110vh;
+    height: 90vh;
+
+    @media screen and (min-width: 600px) {
+        height: 180vh;
+    }
 
     .logo {
         display: block;
