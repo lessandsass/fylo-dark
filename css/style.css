@@ -139,6 +139,12 @@ header .flex-container {
     width: 25%;
   }
 }
+@media screen and (max-width: 813px) {
+  .hero__image {
+    padding: 0.9em 0 0;
+    width: 25%;
+  }
+}
 @media screen and (max-width: 769px) {
   .hero__image {
     padding: 3.8em 0;
