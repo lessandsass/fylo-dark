@@ -133,6 +133,12 @@ header .flex-container {
     width: 40%;
   }
 }
+@media screen and (max-width: 845px) {
+  .hero__image {
+    padding: 1.8em 0 0;
+    width: 25%;
+  }
+}
 @media screen and (max-width: 769px) {
   .hero__image {
     padding: 3.8em 0;
@@ -174,6 +180,12 @@ header .flex-container {
     font-size: 3.58rem;
   }
 }
+@media screen and (max-width: 845px) {
+  .hero__text h1 {
+    font-size: 1.98rem;
+    margin: 0.8em 0 1.3em;
+  }
+}
 @media screen and (max-width: 769px) {
   .hero__text h1 {
     font-size: 2.98rem;
@@ -204,6 +216,12 @@ header .flex-container {
 @media screen and (max-width: 1000px) {
   .hero .btn-primary {
     font-size: 1.68rem;
+    padding: 0.6em 1.3em;
+  }
+}
+@media screen and (max-width: 845px) {
+  .hero .btn-primary {
+    font-size: 0.98rem;
     padding: 0.6em 1.3em;
   }
 }
