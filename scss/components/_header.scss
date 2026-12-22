@@ -4,16 +4,16 @@ header {
     border: 2px solid red;
     height: 90vh;
 
-    @media screen and (min-width: 845px) and (max-width: 1025px) {
-        height: 74vh;
-    }
-
     @media screen and (max-width: 845px) {
         height: 130vh;
     }
 
+    @media screen and (max-width: 769px) {
+        height: 90vh;
+    }
+
     @media screen and (max-width: 391px) {
-        height: 80vh;
+        height: 90vh;
     }
 
     .logo {

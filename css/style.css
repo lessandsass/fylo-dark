@@ -73,19 +73,19 @@ header {
   border: 2px solid red;
   height: 90vh;
 }
-@media screen and (min-width: 845px) and (max-width: 1025px) {
-  header {
-    height: 74vh;
-  }
-}
 @media screen and (max-width: 845px) {
   header {
     height: 130vh;
   }
 }
+@media screen and (max-width: 769px) {
+  header {
+    height: 90vh;
+  }
+}
 @media screen and (max-width: 391px) {
   header {
-    height: 80vh;
+    height: 90vh;
   }
 }
 header .logo {
@@ -127,12 +127,24 @@ header .flex-container {
   height: auto;
   padding-bottom: 0.4em;
 }
-@media screen and (min-width: 600px) {
+@media screen and (max-width: 1024px) {
+  .hero__image {
+    padding: 2.8em 0 0;
+    width: 40%;
+  }
+}
+@media screen and (max-width: 769px) {
+  .hero__image {
+    padding: 3.8em 0;
+    width: 55%;
+  }
+}
+@media screen and (max-width: 600px) {
   .hero__image {
     width: 35%;
   }
 }
-@media screen and (min-width: 400px) {
+@media screen and (max-width: 400px) {
   .hero__image {
     width: 25%;
   }
@@ -140,7 +152,7 @@ header .flex-container {
 @media screen and (max-width: 391px) {
   .hero__image {
     padding: 2.8em 0;
-    width: 70%;
+    width: 75%;
   }
 }
 .hero__text {
@@ -152,19 +164,30 @@ header .flex-container {
   color: #fff;
   margin: 0.8em 0 1.3em;
 }
-@media screen and (min-width: 1000px) {
+@media screen and (max-width: 1024px) {
+  .hero__text h1 {
+    font-size: 2.58rem;
+  }
+}
+@media screen and (max-width: 1000px) {
   .hero__text h1 {
     font-size: 3.58rem;
   }
 }
-@media screen and (min-width: 600px) {
+@media screen and (max-width: 769px) {
+  .hero__text h1 {
+    font-size: 2.98rem;
+    margin: 0.8em 0 1.3em;
+  }
+}
+@media screen and (max-width: 600px) {
   .hero__text h1 {
     font-size: 2.28rem;
   }
 }
 @media screen and (max-width: 391px) {
   .hero__text h1 {
-    font-size: 1.68rem;
+    font-size: 2.12rem;
     margin: 0.8em 0 2.3em;
   }
 }
@@ -172,7 +195,13 @@ header .flex-container {
   padding: 1.1em 3.3em;
   font-size: 0.9rem;
 }
-@media screen and (min-width: 1000px) {
+@media screen and (max-width: 1024px) {
+  .hero .btn-primary {
+    font-size: 1.18rem;
+    padding: 0.5em 1.2em;
+  }
+}
+@media screen and (max-width: 1000px) {
   .hero .btn-primary {
     font-size: 1.68rem;
     padding: 0.6em 1.3em;
