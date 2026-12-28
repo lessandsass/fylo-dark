@@ -11,36 +11,53 @@ $mq-391-down: "screen and (max-width: 391px)";
 
 
 .hero {
-    margin: 0 auto;
+    margin: 5em auto;
     display: flex;
     // flex-flow: column-reverse;
-    // justify-content: space-evenly;
+    justify-content: space-evenly;
     width: 90%;
     // flex-wrap: wrap;
+
+    @media #{$mq-1024-down} {
+        flex-flow: column-reverse;
+        flex: 3;
+    }
 
     @media #{$mq-400-down} {
         padding: 0.4em 0 0.8em;
     }
 
-    @media #{$mq-1024-down} {
-        flex-flow: column-reverse;
-    }
+    
 
     // BEM - Block Element Modifier
     &__image {
         width: 20%;
         height: auto;
-        padding-bottom: 0.4em;
+        margin-bottom: 0.4em;
         display: block;
         // margin: 0 auto;
 
-        @media #{$mq-1024-down} {
-            max-width: 100%;
+        @media screen and (min-width: 1000px) {
+            flex: 2;
+            max-width: 250px;
+            width: 100%;
             height: auto;
+        }
+
+        @media screen and (min-width: 1440px) {
+            flex: 2;
+            width: 100%;
+            height: auto;
+            max-width: 400px;
+        }
+
+        @media #{$mq-1024-down} {
+            width: 100%;
+            height: auto;
+            max-width: 620px;
             align-items: self-end;
             margin: 0;
             padding: 2.8em 0 0;
-            max-width: 100%;
         }
 
         @media #{$mq-845-down} {
@@ -83,10 +100,23 @@ $mq-391-down: "screen and (max-width: 391px)";
         h1 {
             font-size: 1.4rem;
             color: colors.$white;
-            margin: 0.8em 0 1.3em;
+            align-items: center;
 
-            @media screen and (max-width: 1024px) {
-                font-size: 2.58rem;
+            @media screen and (min-width: 1000px) {
+                font-size: 2.18rem;
+                max-width: 550px;
+                align-items: center;
+                margin: 0.8em 0 2.2em;
+                line-height: 1.2;
+            }
+
+            @media screen and (min-width: 1440px) {
+                flex: 3;
+                max-width: 820px;
+                font-size: 3.98rem;
+                align-items: center;
+                margin: 0.8em 0 2.2em;
+                line-height: 1.2;
             }
 
             @media #{$mq-1000-down} {
@@ -121,9 +151,18 @@ $mq-391-down: "screen and (max-width: 391px)";
         padding: 1.1em 3.3em;
         font-size: 0.9rem;
 
-        @media screen and (max-width: 1024px) {
+        @media screen and (min-width: 1000px) {
+            font-size: 0.98rem;
+            padding: 0.7em 1.4em;
+        }
+
+        @media screen and (min-width: 1440px) {
             font-size: 1.18rem;
-            padding: 0.5em 1.2em;
+            padding: 0.8em 1.6em;
+        }
+
+        @media screen and (max-width: 1024px) {
+            
         }
 
         @media #{$mq-1000-down} {
