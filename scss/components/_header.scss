@@ -2,18 +2,22 @@ $mq-1000-up: "screen and (min-width: 1000px)";
 
 header {
     border: 2px solid red;
-    height: 90vh;
+    height: 97vh;
+
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 82%);
 
     @media screen and (max-width: 845px) {
         height: 130vh;
     }
 
     @media screen and (max-width: 769px) {
-        height: 90vh;
+        height: 98vh;
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 90%);
     }
 
     @media screen and (max-width: 391px) {
-        height: 90vh;
+        height: 98vh;
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 94%);
     }
 
     .logo {
