@@ -9,14 +9,21 @@ $mq-600-down: "screen and (max-width: 600px)";
 $mq-400-down: "screen and (max-width: 400px)";
 $mq-391-down: "screen and (max-width: 391px)";
 
-
 .hero {
-    margin: 5em auto;
+    margin: 2em auto;
     display: flex;
     // flex-flow: column-reverse;
     justify-content: space-evenly;
     width: 90%;
     // flex-wrap: wrap;
+
+    @media screen and (min-width: 1000px) {
+        margin: 5em auto;
+    }
+
+    @media screen and (min-width: 1440px) {
+        margin: 5em auto;
+    }
 
     @media #{$mq-1024-down} {
         flex-flow: column-reverse;

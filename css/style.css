@@ -114,10 +114,20 @@ header .flex-container {
 }
 
 .hero {
-  margin: 5em auto;
+  margin: 2em auto;
   display: flex;
   justify-content: space-evenly;
   width: 90%;
+}
+@media screen and (min-width: 1000px) {
+  .hero {
+    margin: 5em auto;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .hero {
+    margin: 5em auto;
+  }
 }
 @media screen and (max-width: 1024px) {
   .hero {
